@@ -24,29 +24,26 @@
         </header>
         <main>
             <div class="justify-content-center align-items-center d-flex vh-100">
-                <div class="card text-center shadow" >
+                <div class="col-4 col-lg-2 col-md-4 col-sm-8">                
+                    <div class="card text-center shadow" >
                     <div class="card-header fw-bold" >Bienvenido</div>
                     <div class="card-body">
                         <img class="card-img-top rounded-circle mx-auto d-block" witdh="100px" height="170px" 
                         src="{{ asset('img/perfil.webp') }}" alt="Title"/>
-                        <h4 class="card-title">Autor</h4>
+                        <h4 class="card-title">Autor {{$oper}}</h4>
                         <p class="card-text">Eduardo Aguilar Reyes</p>
+                        <a class="btn btn-danger" href="/">Regresar</a>
+                        <a class="btn btn-primary" href="/editar">Editar</a>
+
                     </div>
                 </div>
             </div>
-            <center><h1>Bienvenido</h1></center>
-           <center> <div class="card bg-secondary" style="width: 18rem;">
-              <div class="card-body">
-                <h5 class="card-title">Eduardo</h5>
-                <p class="card-text">Sean bienvenidos a mi pagina web en laravel</p>
-              </div>
-            </div></center>
 
-            
+            </div>
         </main>
         <footer>
             <!-- place footer here -->
-        </footer>
+        </footer>   
         <!-- Bootstrap JavaScript Libraries -->
         <script
             src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"

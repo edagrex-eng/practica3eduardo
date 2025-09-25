@@ -1,5 +1,7 @@
 <?php
 
+use App\Http\Controllers\ControllerUser;
+
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -8,3 +10,4 @@ Route::get('/', function () {
 Route::get('/index', function () {
     return view('index');
 });
+Route::get('/editar',[ControllerUser::class, 'edit']);
