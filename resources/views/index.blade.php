@@ -30,11 +30,17 @@
                     <div class="card-body">
                         <img class="card-img-top rounded-circle mx-auto d-block" witdh="100px" height="170px" 
                         src="{{ asset('img/perfil.webp') }}" alt="Title"/>
-                        <h4 class="card-title">Autor {{$oper}}</h4>
-                        <p class="card-text">Eduardo Aguilar Reyes</p>
-                        <a class="btn btn-danger" href="/">Regresar</a>
-                        <a class="btn btn-primary" href="/editar">Editar</a>
-
+                        <h4 class="card-title">Autor</h4>
+                        <form action="/editar" method="POST">
+                            @csrf
+                            @if ($oper ?? false )
+                                <input type="text" name="name" id="name" value="{{ $nombre?? ''}}">
+                            @else
+                                <p class="card-text">{{ $nombre?? 'Pendiente...'}}</p>
+                            @endif
+                            <a class="btn btn-danger" href="/">Regresar</a>
+                            <button type="submit" class="btn btn-primary">Editar</a>
+                        </form>
                     </div>
                 </div>
             </div>

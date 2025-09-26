@@ -11,3 +11,4 @@ Route::get('/index', function () {
     return view('index');
 });
 Route::get('/editar',[ControllerUser::class, 'edit']);
+Route::post('/editar',[ControllerUser::class, 'edit']);
